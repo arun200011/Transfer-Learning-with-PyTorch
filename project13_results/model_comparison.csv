@@ -1,0 +1,3 @@
+Method,Test Accuracy (%),Test Loss,Correct Predictions
+Feature Extraction,80.36,0.5762741507623143,8036
+Fine-Tuning,90.2,0.36851149558955537,9020
